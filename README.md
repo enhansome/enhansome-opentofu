@@ -33,9 +33,9 @@
 
 ## Official
 
-* [OpenTofu repository](https://github.com/opentofu/opentofu) ⭐ 31,012 | 🐛 389 | 🌐 Go | 📅 2026-11-26 🎉
-* [Weekly updates](https://github.com/opentofu/opentofu/discussions/categories/weekly-updates) ⭐ 31,012 | 🐛 389 | 🌐 Go | 📅 2026-11-26
-* [Registry](https://github.com/opentofu/registry) ⭐ 412 | 🐛 7 | 🌐 Go | 📅 2026-11-27
+* [OpenTofu repository](https://github.com/opentofu/opentofu) ⭐ 31,023 | 🐛 394 | 🌐 Go | 📅 2026-11-27 🎉
+* [Weekly updates](https://github.com/opentofu/opentofu/discussions/categories/weekly-updates) ⭐ 31,023 | 🐛 394 | 🌐 Go | 📅 2026-11-27
+* [Registry](https://github.com/opentofu/registry) ⭐ 412 | 🐛 13 | 🌐 Go | 📅 2026-11-28
 * [Registry MCP Server](https://github.com/opentofu/opentofu-mcp-server#opentofu-mcp-server) ⭐ 117 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-21
 * [Technical Steering Committee updates](https://github.com/opentofu/org/tree/main/TSC) ⭐ 4 | 🐛 9 | 📅 2026-10-16
 * [Fork announcement](https://opentofu.org/announcement)
@@ -85,12 +85,12 @@
 
 *Simplify your OpenTofu workflows with a thin wrapper.*
 
-* [Terragrunt](https://github.com/gruntwork-io/terragrunt) ⭐ 9,939 | 🐛 210 | 🌐 Go | 📅 2026-11-26 - Keep your configurations DRY, work with multiple modules, and manage remote state.
-* [Terramate](https://github.com/terramate-io/terramate) ⭐ 3,649 | 🐛 102 | 🌐 Go | 📅 2026-11-09 - Automation, orchestration, and code generation for OpenTofu, Terraform, Kubernetes, and others.
-* [Atmos](https://github.com/cloudposse/atmos) ⭐ 1,423 | 🐛 271 | 🌐 Go | 📅 2026-11-27 - Orchestration tool that keeps environment configuration DRY.
+* [Terragrunt](https://github.com/gruntwork-io/terragrunt) ⭐ 9,940 | 🐛 209 | 🌐 Go | 📅 2026-11-27 - Keep your configurations DRY, work with multiple modules, and manage remote state.
+* [Terramate](https://github.com/terramate-io/terramate) ⭐ 3,648 | 🐛 102 | 🌐 Go | 📅 2026-11-09 - Automation, orchestration, and code generation for OpenTofu, Terraform, Kubernetes, and others.
+* [Atmos](https://github.com/cloudposse/atmos) ⭐ 1,423 | 🐛 271 | 🌐 Go | 📅 2026-11-28 - Orchestration tool that keeps environment configuration DRY.
 * [pug](https://github.com/leg100/pug) ⭐ 704 | 🐛 20 | 🌐 Go | 📅 2026-01-02 - A terminal user interface for power users.
 * [tfwrapper](https://github.com/claranet/tfwrapper) ⭐ 157 | 🐛 8 | 🌐 Python | 📅 2026-11-26 - Python wrapper that simplifies OpenTofu usage and enforces best practices.
-* [tf](https://github.com/dex4er/tf) ⭐ 87 | 🐛 8 | 🌐 Go | 📅 2026-11-26 - Less verbose and more friendly command outputs.
+* [tf](https://github.com/dex4er/tf) ⭐ 87 | 🐛 8 | 🌐 Go | 📅 2026-11-27 - Less verbose and more friendly command outputs.
 * [easy\_infra](https://github.com/SeisoLLC/easy_infra) ⭐ 78 | 🐛 6 | 🌐 Python | 📅 2026-11-26 - Docker container to simplify and secure the use of infrastructure as code.
 * [tfam](https://github.com/Ant0wan/tfam) ⭐ 24 | 🐛 0 | 🌐 Rust | 📅 2025-03-06 - Rust-powered wrapper for concurrent Terraform/OpenTofu apply, enabling multi-deployment support.
 * [tfexe](https://github.com/Ant0wan/tfexe) ⭐ 4 | 🐛 0 | 🌐 Shell | 📅 2023-11-03 - Rust-powered wrapper for seamless execution of tfswitch and Terraform/OpenTofu with version control.
@@ -98,7 +98,7 @@
 
 ### CI
 
-* [pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform) ⭐ 3,788 | 🐛 31 | 🌐 Shell | 📅 2026-11-24 - Collection of pre-commit git hooks for validating, formatting, and documenting Terraform and OpenTofu code.
+* [pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform) ⭐ 3,788 | 🐛 32 | 🌐 Shell | 📅 2026-11-24 - Collection of pre-commit git hooks for validating, formatting, and documenting Terraform and OpenTofu code.
 * [tofu-controller](https://github.com/flux-iac/tofu-controller) ⭐ 1,733 | 🐛 158 | 🌐 Go | 📅 2026-11-25 - GitOps OpenTofu and Terraform controller for Flux.
 * [terraform-github-actions](https://github.com/dflook/terraform-github-actions) ⭐ 998 | 🐛 34 | 🌐 Python | 📅 2026-11-10 - GitHub Actions for OpenTofu.
 * [TF-via-PR](https://github.com/OP5dev/TF-via-PR) ⭐ 349 | 🐛 16 | 🌐 Shell | 📅 2026-11-13 - GitHub Action to init, plan and apply Terraform/OpenTofu via PR automation.
@@ -108,16 +108,16 @@
 * [c3x](https://github.com/c3xdev/c3x) ⭐ 38 | 🐛 3 | 🌐 Go | 📅 2026-10-23 - Cost estimates for OpenTofu code, including `.tofu` files and provider `for_each`, posted as a pull request comment.
 * [tofUI](https://github.com/65156/tofUI) ⭐ 7 | 🐛 0 | 🌐 HTML | 📅 2026-09-14 - Easily export OpenTofu and Terraform plans in HTML for better readability.
 * [cloud-drift-report](https://github.com/orchesterra/cloud-drift-report) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Read-only drift report for OpenTofu and Terraform (`plan -refresh-only`), plus AWS resources that no state file covers.
-* [opentofu-updater-action](https://github.com/drumandbytes/opentofu-updater-action) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-21 - Keeps OpenTofu and Terraform providers, modules, Helm charts and container images up to date by opening pull requests.
+* [opentofu-updater-action](https://github.com/drumandbytes/opentofu-updater-action) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Keeps OpenTofu and Terraform providers, modules, Helm charts and container images up to date by opening pull requests.
 * [tofu-garnish](https://github.com/lowlydba/tofu-garnish) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-21 - GitHub Action to publish OpenTofu outputs as a static GitHub Pages site.
 * [Atlantis](https://www.runatlantis.io/) - Automating workflows via pull requests.
 * [Burrito](https://docs.burrito.tf/latest/overview/) - A TACoS (Terraform Automation and Collaboration Software) that works inside Kubernetes.
 
 ### Tests
 
-* [Checkov](https://github.com/bridgecrewio/checkov) ⭐ 9,179 | 🐛 282 | 🌐 Python | 📅 2026-11-25 - Static analysis tool that scans Terraform and OpenTofu templates for security and compliance misconfigurations.
-* [Terratest](https://github.com/gruntwork-io/terratest) ⭐ 7,993 | 🐛 9 | 🌐 Go | 📅 2026-11-25 - Go library that makes writing automated tests for your infrastructure code easier.
-* [KICS](https://github.com/Checkmarx/kics) ⭐ 2,754 | 🐛 348 | 🌐 Open Policy Agent | 📅 2026-11-26 - Open-source static analysis tool that finds security vulnerabilities and misconfigurations in IaC, including OpenTofu.
+* [Checkov](https://github.com/bridgecrewio/checkov) ⭐ 9,179 | 🐛 285 | 🌐 Python | 📅 2026-11-25 - Static analysis tool that scans Terraform and OpenTofu templates for security and compliance misconfigurations.
+* [Terratest](https://github.com/gruntwork-io/terratest) ⭐ 7,995 | 🐛 9 | 🌐 Go | 📅 2026-11-25 - Go library that makes writing automated tests for your infrastructure code easier.
+* [KICS](https://github.com/Checkmarx/kics) ⭐ 2,754 | 🐛 345 | 🌐 Open Policy Agent | 📅 2026-11-27 - Open-source static analysis tool that finds security vulnerabilities and misconfigurations in IaC, including OpenTofu.
 
 ### State
 
@@ -139,9 +139,9 @@
 *Alternatives to Terraform Cloud.*
 
 * [digger](https://github.com/diggerhq/digger) ⭐ 5,085 | 🐛 519 | 🌐 Go | 📅 2026-11-19 - Open-source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline.
-* [Terrateam](https://github.com/terrateamio/terrateam) ⭐ 1,331 | 🐛 117 | 🌐 OCaml | 📅 2026-11-26 - Open-source alternative to Terraform Cloud/Enterprise. GitOps-first and built for scale, security, and reliability across modern VCS providers.
-* [terrakube](https://github.com/AzBuilder/terrakube) ⭐ 1,014 | 🐛 164 | 🌐 Java | 📅 2026-11-26 - Open-source platform with a private registry, remote state, custom flows, scheduled workspaces, and visual states.
-* [Kumoss](https://github.com/InditexTech/kumoss) ⭐ 156 | 🐛 41 | 🌐 Python | 📅 2026-11-26 - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated OpenTofu pull requests with drift reconciled.
+* [Terrateam](https://github.com/terrateamio/terrateam) ⭐ 1,331 | 🐛 117 | 🌐 OCaml | 📅 2026-11-27 - Open-source alternative to Terraform Cloud/Enterprise. GitOps-first and built for scale, security, and reliability across modern VCS providers.
+* [terrakube](https://github.com/AzBuilder/terrakube) ⭐ 1,014 | 🐛 160 | 🌐 Java | 📅 2026-11-27 - Open-source platform with a private registry, remote state, custom flows, scheduled workspaces, and visual states.
+* [Kumoss](https://github.com/InditexTech/kumoss) ⭐ 156 | 🐛 43 | 🌐 Python | 📅 2026-11-27 - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated OpenTofu pull requests with drift reconciled.
 * [tofutf](https://github.com/tofutf/tofutf) ⭐ 82 | 🐛 37 | 🌐 Go | 📅 2024-12-13 - Open-source alternative to Terraform Enterprise with SSO, team management, agents, etc.
 * [Stackorder](https://github.com/stackorder/stackorder) ⭐ 2 | 🐛 3 | 🌐 Go | 📅 2026-11-16 - Open-source OpenTofu and Terraform orchestrator on GitHub Actions that resolves cross-stack dependencies and applies changes in waves.
 * [Buddy](https://buddy.works) - Hosted CI/CD platform with native OpenTofu and Terraform plan, apply, and drift-detection actions, approval gates, and locked state storage.
@@ -152,9 +152,9 @@
 ### Registry
 
 * [citizen](https://github.com/outsideris/citizen) ⭐ 651 | 🐛 44 | 🌐 JavaScript | 📅 2024-10-12 - Private registry for modules and providers with support for multiple databases and storages.
-* [terralist](https://github.com/terralist/terralist) ⭐ 527 | 🐛 22 | 🌐 Go | 📅 2026-11-26 - Private registry for providers and modules.
-* [terrareg](https://github.com/MatthewJohn/terrareg) ⭐ 348 | 🐛 20 | 🌐 Go | 📅 2026-11-18 - Open-source modules registry with UI, optional Git integration and deep analysis.
-* [boring-registry](https://github.com/boring-registry/boring-registry) ⭐ 302 | 🐛 30 | 🌐 Go | 📅 2026-11-26 - An open-source module and provider registry compatible with OpenTofu.
+* [terralist](https://github.com/terralist/terralist) ⭐ 527 | 🐛 22 | 🌐 Go | 📅 2026-11-28 - Private registry for providers and modules.
+* [terrareg](https://github.com/MatthewJohn/terrareg) ⭐ 348 | 🐛 21 | 🌐 Go | 📅 2026-11-18 - Open-source modules registry with UI, optional Git integration and deep analysis.
+* [boring-registry](https://github.com/boring-registry/boring-registry) ⭐ 302 | 🐛 30 | 🌐 Go | 📅 2026-11-28 - An open-source module and provider registry compatible with OpenTofu.
 * [tapir](https://github.com/PacoVK/tapir) ⭐ 239 | 🐛 30 | 🌐 Java | 📅 2026-11-25 - Private registry for modules and providers with a UI.
 * [terraform-registry](https://github.com/nrkno/terraform-registry) ⭐ 120 | 🐛 20 | 🌐 Go | 📅 2026-11-24 - Modules registry with authentication and support for multiple backends.
 * [terustry](https://github.com/veepee-oss/terustry) ⭐ 73 | 🐛 0 | 🌐 Rust | 📅 2024-08-13 - Proxy registry for providers.
@@ -168,11 +168,11 @@
 ### Helpers
 
 * [TerraVision](https://github.com/patrickchugh/terravision) ⭐ 1,701 | 🐛 11 | 🌐 Python | 📅 2026-11-26 - Generate cloud architecture diagrams with official AWS, Azure and GCP icons from OpenTofu or Terraform code.
-* [terratag](https://github.com/env0/terratag) ⭐ 1,058 | 🐛 6 | 🌐 Go | 📅 2026-11-25 - CLI tool allowing for tags or labels to be applied across an entire set of OpenTofu/Terraform files.
+* [terratag](https://github.com/env0/terratag) ⭐ 1,058 | 🐛 6 | 🌐 Go | 📅 2026-11-28 - CLI tool allowing for tags or labels to be applied across an entire set of OpenTofu/Terraform files.
 * [tfupdate](https://github.com/minamijoyo/tfupdate) ⭐ 660 | 🐛 19 | 🌐 Go | 📅 2026-10-26 - Update version constraints in your Terraform / OpenTofu configurations.
 * [OpenTofu Language Server](https://github.com/opentofu/tofu-ls) ⭐ 192 | 🐛 18 | 🌐 Go | 📅 2026-11-24 - The OpenTofu Language Server.
 * [zed Extension](https://github.com/ashpool37/zed-extension-opentofu) ⭐ 8 | 🐛 3 | 🌐 Tree-sitter Query | 📅 2025-06-27 - Extension for the Zed Editor.
-* [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/opentofu) ⭐ 3 | 🐛 1 | 🌐 Shell | 📅 2026-11-26 - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/opentofu) ⭐ 3 | 🐛 1 | 🌐 Shell | 📅 2026-11-27.
+* [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/opentofu) ⭐ 3 | 🐛 1 | 🌐 Shell | 📅 2026-11-27 - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/opentofu) ⭐ 3 | 🐛 1 | 🌐 Shell | 📅 2026-11-27.
 * [VS Code Extension](https://open-vsx.org/extension/OpenTofu/vscode-opentofu) - Extension for Visual Studio Code with the OpenTofu Language Server adds editing features for OpenTofu files such as syntax highlighting, IntelliSense, code navigation, code formatting, module explorer.
 
 ## Learning
@@ -209,4 +209,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
